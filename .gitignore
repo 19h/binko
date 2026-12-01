@@ -1,0 +1,160 @@
+# =============================================================================
+# Build directories & CMake artifacts
+# =============================================================================
+build/
+build-*/
+out/
+install/
+_deps/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CMakeUserPresets.json
+CTestTestfile.cmake
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest*.txt
+CPackConfig.cmake
+CPackSourceConfig.cmake
+compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+
+# =============================================================================
+# Compiled objects, libraries, executables & precompiled headers
+# =============================================================================
+*.o
+*.obj
+*.ko
+*.lo
+*.slo
+*.d
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pch
+*.gch
+*.pcm
+*.bmi
+*.ilk
+*.exp
+*.pdb
+*.idb
+*.tlog
+*.lastbuildstate
+*.dSYM/
+
+# =============================================================================
+# Profiling, coverage, sanitizer & crash outputs
+# =============================================================================
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+default.profraw
+perf.data
+perf.data.old
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+vgcore.*
+core
+core.*
+*.dmp
+*.mdmp
+*.stackdump
+
+# =============================================================================
+# Media streams, frame/audio dumps & test outputs
+# =============================================================================
+*.bk2
+*.bik
+*.ppm
+*.pgm
+*.pbm
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.yuv
+*.y4m
+*.raw
+*.wav
+*.flac
+*.mp4
+*.mkv
+
+# =============================================================================
+# Binary analysis & reverse-engineering databases
+# =============================================================================
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.bndb
+*.pat
+*.sig
+
+# =============================================================================
+# IDEs, editors & language servers
+# =============================================================================
+.vscode/
+.idea/
+.vs/
+.clangd/
+.cache/
+.ccls-cache/
+*.sln
+*.vcxproj
+*.vcxproj.*
+*.vcproj
+*.suo
+*.user
+*.xcodeproj/
+*.xcworkspace/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.rej
+*.log
+
+# =============================================================================
+# Package managers & local environment
+# =============================================================================
+vcpkg_installed/
+.conan/
+conanbuildinfo.*
+conaninfo.txt
+conan.lock
+.env
+.env.local
+
+# =============================================================================
+# Operating system metadata
+# =============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
