@@ -34,10 +34,14 @@ constexpr std::array<uint8_t, 16> kBinkLogoStub = {
 uint32_t AudioTrackStream::decode_current_frame(std::span<uint8_t> dst) {
     if (!is_open() || owner_ == nullptr || owner_->current_frame_view_.empty()) return 0;
     const auto chunk = owner_->extract_track_chunk(owner_->current_frame_view_, info_.index);
-    if (chunk.empty()) return 0;
+    if (chunk.size() < 4) return 0;
+    uint32_t unpacked_bytes = 0;
+    std::memcpy(&unpacked_bytes, chunk.data(), sizeof(uint32_t));
+    if (unpacked_bytes == 0) return 0;
     ring_.reset();
     (void)decoder_.decode_chunk(chunk, ring_, false);
-    return static_cast<uint32_t>(ring_.read(dst));
+    const size_t want = std::min<size_t>(dst.size(), unpacked_bytes);
+    return static_cast<uint32_t>(ring_.read(dst.subspan(0, want)));
 }
 
 // ============================================================================

@@ -36,7 +36,7 @@ flowchart LR
 | **Audio (v1 & v2)** | Bink Audio v1 and Bink Audio v2 (`0x40000000`), 29-bit float headers, 96-entry undecibel critical-band quantization, SSSE3 split magnitude/sign unpacker, unnormalized DCT-III via split-radix `radfft`, SSE2 overlap-add crossfade, multi-track selection, `AudioTrackStream`, and `SoftwareSoundBackend`. |
 | **Blitter** | YCbCr(A)→RGB conversion for 11 output formats (`RGBA32`, `BGRA32`, `ARGB32`, `RGB32`, `RGB24`, `BGR24`, `RGB565`, `RGB555`, `RGB4444`, `RGB5551`, `R10G10B10A2`), custom 4×4 colorspace matrices, sub-rect blitting (`copy_to_buffer_rect`), and SSE2/AVX2 fast paths. |
 | **Concurrency & I/O** | 7-worker `std::jthread` `AsyncPool`, lock-free slice assignment, race-free per-slice interior deblocking with watermarked boundary seam completion, buffered `FileIO` with ring preloading & bandwidth simulation, zero-copy `MemoryIO`, and custom allocator hooks. |
-| **Tooling & Tests** | `bink2_info` CLI (stream inspection, PPM frame dumps, WAV audio extraction, multi-threaded benchmarks, SRT loading) and a 21-test self-contained unit/end-to-end suite (`bink2_tests`). |
+| **Tooling & Tests** | `bink2_info` CLI (stream inspection, direct zero-temp `--to-mp4` H.264/AAC conversion with multi-track audio & SRT muxing, native `--dump-y4m` pipe, PPM/WAV dumps, multi-threaded benchmarks) and a 21-test self-contained unit/end-to-end suite (`bink2_tests`). |
 
 ---
 
@@ -92,11 +92,17 @@ cmake --build build-asan -j && ctest --test-dir build-asan --output-on-failure
 # Inspect container headers, slices, and audio tracks
 ./build/bink2_info video.bk2
 
+# Convert directly to H.264/AAC MP4 via ffmpeg (zero temp video frames, all audio tracks preserved)
+./build/bink2_info video.bk2 --to-mp4 output.mp4 --crf 18 --preset fast --threads 7
+
+# Stream native 4:2:0 YUV4MPEG2 (Y4M) directly into any encoder
+./build/bink2_info video.bk2 --threads 7 --dump-y4m - | ffmpeg -f yuv4mpegpipe -i - -c:v libx265 out.mp4
+
 # Decode 60 frames across 7 async worker threads, dumping PPM frames and Track 0 WAV
 ./build/bink2_info video.bk2 --frames 60 --threads 7 --dump-ppm out/frame_ --dump-wav out/audio.wav
 
-# Load an external UTF-8/UTF-16 .srt subtitle file alongside inspection/decode
-./build/bink2_info video.bk2 --srt subs.srt --frames 30
+# Load an external UTF-8/UTF-16 .srt subtitle file (also muxed into --to-mp4 as mov_text)
+./build/bink2_info video.bk2 --srt subs.srt --to-mp4 output.mp4
 ```
 
 ---
