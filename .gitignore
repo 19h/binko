@@ -70,8 +70,10 @@ callgrind.out.*
 cachegrind.out.*
 massif.out.*
 vgcore.*
+# Crash dumps only, not the source directories with the name core.
 core
-core.*
+!core/
+core.[0-9]*
 *.dmp
 *.mdmp
 *.stackdump
