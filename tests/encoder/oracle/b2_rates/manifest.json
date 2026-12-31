@@ -1,0 +1,89 @@
+{
+ "reference": {
+  "tool": "RAD's Bink encoder"
+ },
+ "cases": [
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_auto.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_d5k.bk2",
+   "switches": [
+    "/Bink2",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_d5k_r1_5.bk2",
+   "switches": [
+    "/Bink2",
+    "/D5000(1-5)"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_d5k_d10k_r1_5.bk2",
+   "switches": [
+    "/Bink2",
+    "/D5000",
+    "/D10000(1-5)"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_auto_after_global.bk2",
+   "switches": [
+    "/Bink2",
+    "/D10000",
+    "/DataRateAutomatic(2-5)"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_pct50.bk2",
+   "switches": [
+    "/Bink2",
+    "/DataRateByPercent50"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_pct50_r4_10.bk2",
+   "switches": [
+    "/Bink2",
+    "/DataRateByPercent50(4-10)"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_peakmult_r1_5.bk2",
+   "switches": [
+    "/Bink2",
+    "/D5000",
+    "/PeakDataRateMult1.0(1-5)"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_q05.bk2",
+   "switches": [
+    "/Bink2",
+    "/DataRateByQuality0.5"
+   ]
+  },
+  {
+   "input": "in/seq15.y4m",
+   "output": "out/b2_q02_r4_10.bk2",
+   "switches": [
+    "/Bink2",
+    "/DataRateByQuality0.2(4-10)"
+   ]
+  }
+ ]
+}

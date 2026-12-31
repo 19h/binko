@@ -1,0 +1,1322 @@
+{
+ "reference": {
+  "tool": "RAD's Bink encoder"
+ },
+ "cases": [
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_gamma_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma0.5"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_gamma_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_gamma_2.2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma2.2"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_gamma_3.0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma3.0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_blackclamp_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_blackclamp_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0.1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_blackclamp_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0.5"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_blackclamp_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_contrast_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_contrast_0.03.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.03"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_contrast_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_contrast_0.25.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.25"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_contrast_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.5"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_brightness_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_brightness_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness0.5"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_brightness_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_brightness_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness2"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_saturation_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_saturation_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation0.5"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_saturation_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_saturation_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation2"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_smooth_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_smooth_20.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth20"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_smooth_50.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth50"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_smooth_100.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth100"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_def.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_0.02.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.02"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_0.05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.05"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.1"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_0.1_4.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.1,4"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_denoise_0.5_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.5,8"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_gamma_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma0.5"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_gamma_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_gamma_2.2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma2.2"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_gamma_3.0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma3.0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_blackclamp_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_blackclamp_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp0.1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_blackclamp_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp0.5"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_blackclamp_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_contrast_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_contrast_0.03.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.03"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_contrast_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_contrast_0.25.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.25"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_contrast_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.5"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_brightness_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_brightness_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness0.5"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_brightness_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_brightness_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness2"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_saturation_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_saturation_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation0.5"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_saturation_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_saturation_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation2"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_smooth_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_smooth_20.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth20"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_smooth_50.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth50"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_smooth_100.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth100"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_def.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_0.02.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.02"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_0.05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.05"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.1"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_0.1_4.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.1,4"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_denoise_0.5_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.5,8"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_gamma_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma0.5"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_gamma_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_gamma_2.2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma2.2"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_gamma_3.0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma3.0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_blackclamp_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_blackclamp_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0.1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_blackclamp_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0.5"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_blackclamp_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_contrast_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_contrast_0.03.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.03"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_contrast_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_contrast_0.25.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.25"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_contrast_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Contrast0.5"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_brightness_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_brightness_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness0.5"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_brightness_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_brightness_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness2"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_saturation_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_saturation_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation0.5"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_saturation_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_saturation_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Saturation2"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_smooth_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_smooth_20.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth20"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_smooth_50.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth50"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_smooth_100.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Smooth100"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_def.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_0.02.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.02"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_0.05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.05"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.1"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_0.1_4.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.1,4"
+   ]
+  },
+  {
+   "input": "in/g16_ramp.png",
+   "output": "out/gr_denoise_0.5_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Denoise0.5,8"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_gamma_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma0.5"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_gamma_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_gamma_2.2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma2.2"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_gamma_3.0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma3.0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_blackclamp_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_blackclamp_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp0.1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_blackclamp_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp0.5"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_blackclamp_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/BlackClamp1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_contrast_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_contrast_0.03.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.03"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_contrast_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_contrast_0.25.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.25"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_contrast_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Contrast0.5"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_brightness_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_brightness_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness0.5"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_brightness_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_brightness_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Brightness2"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_saturation_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_saturation_0.5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation0.5"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_saturation_1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_saturation_2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Saturation2"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_smooth_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_smooth_20.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth20"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_smooth_50.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth50"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_smooth_100.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Smooth100"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_def.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_0.02.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.02"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_0.05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.05"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_0.1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.1"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_0.1_4.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.1,4"
+   ]
+  },
+  {
+   "input": "in/rgba8.png",
+   "output": "out/rg_denoise_0.5_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Denoise0.5,8"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_chain1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma1.5",
+    "/Contrast0.1",
+    "/Brightness1.3",
+    "/Saturation0.7",
+    "/Smooth30",
+    "/Denoise0.05,2"
+   ]
+  },
+  {
+   "input": "in/c16_rand.png",
+   "output": "out/cr_chain2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/BlackClamp0.05",
+    "/Gamma0.8",
+    "/Saturation1.8",
+    "/Denoise0.02,1",
+    "/Contrast0.2"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_chain.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Gamma1.8",
+    "/Brightness0.8",
+    "/Contrast0.15",
+    "/Saturation0.5",
+    "/Smooth50"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_chain_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/AlphaPremulIn",
+    "/Gamma2",
+    "/Contrast0.1",
+    "/Smooth20",
+    "/Denoise0.1,3"
+   ]
+  },
+  {
+   "input": "in/a16_pat.png",
+   "output": "out/ap_chain_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/AlphaPremulOut",
+    "/Brightness1.5",
+    "/Saturation0.5",
+    "/Denoise0.05,2"
+   ]
+  },
+  {
+   "input": "in/gen16_3f.y4m",
+   "output": "out/y3_bright_fade.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness0,1"
+   ]
+  },
+  {
+   "input": "in/gen16_3f.y4m",
+   "output": "out/y3_bright_fade2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Brightness2,0.2"
+   ]
+  },
+  {
+   "input": "in/gen16_3f.y4m",
+   "output": "out/y3_chain.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Gamma1.3",
+    "/Contrast0.05",
+    "/Saturation0.8",
+    "/Smooth25",
+    "/Denoise0.05,2"
+   ]
+  }
+ ]
+}

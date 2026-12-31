@@ -1,0 +1,152 @@
+{
+  "reference": "RAD's Bink encoder",
+  "cases": [
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_k1.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1"
+      ]
+    },
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_k2.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery2"
+      ]
+    },
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_k3.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery3"
+      ]
+    },
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old"
+      ]
+    },
+    {
+      "input": "seq/static.avi",
+      "output": "out/static_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/subpix.avi",
+      "output": "out/subpix_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/edge.avi",
+      "output": "out/edge_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/bigmove.avi",
+      "output": "out/bigmove_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/noise.avi",
+      "output": "out/noise_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/cut.avi",
+      "output": "out/cut_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "seq/alpha/f??.png*0-5",
+      "output": "out/alpha_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "seq/constalpha/f??.png*0-3",
+      "output": "out/constalpha_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "seq/alpha/f??.png*0-5",
+      "output": "out/alpha_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "seq/constalpha/f??.png*0-3",
+      "output": "out/constalpha_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_lowrate.bik",
+      "switches": [
+        "/Bink1",
+        "/D1000"
+      ]
+    },
+    {
+      "input": "seq/noise.avi",
+      "output": "out/noise_lowrate.bik",
+      "switches": [
+        "/Bink1",
+        "/D1500"
+      ]
+    },
+    {
+      "input": "seq/edge.avi",
+      "output": "out/edge_d10000.bik",
+      "switches": [
+        "/Bink1",
+        "/D10000"
+      ]
+    },
+    {
+      "input": "seq/move.avi",
+      "output": "out/move_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/D5000"
+      ]
+    }
+  ]
+}

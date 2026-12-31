@@ -1,0 +1,38 @@
+{
+  "reference": {
+    "name": "RAD's Bink encoder",
+    "flags": ["/Bink1 or /Bink2", "/Overwrite", "/AutoClose"]
+  },
+  "cases": [
+    {
+      "name": "bink1_constant_64x64_bikk",
+      "codec": "BIKk",
+      "input": "64x64 Y=200 Cb=Cr=128 RGB/YUV4MPEG2 frame",
+      "flags": ["/Bink1"],
+      "file_sha256": "9e6f5e454703a3381088590f7781f92d9b5ecb4027d1f090522b9e323168d1fb",
+      "file_size": 160,
+      "packet_size": 104,
+      "status": "byte-identical"
+    },
+    {
+      "name": "bink2_constant_64x64_kb2n",
+      "codec": "KB2n",
+      "input": "64x64 Y=200 Cb=Cr=128 RGB/YUV4MPEG2 frame",
+      "flags": ["/Bink2"],
+      "file_sha256": "50be88a9c423d506e67e4182f3b5815945429bafbfed7f21676a8c75e473f173",
+      "file_size": 96,
+      "status": "byte-identical"
+    },
+    {
+      "name": "bink1_gradient_64x64_bikk",
+      "codec": "BIKk",
+      "input": "64x64 Y=min(255,40+3x+2y) Cb=Cr=128",
+      "flags": ["/Bink1"],
+      "file_sha256": "b2b341259bbaaad805286246a0fd9e470ffc61d71c90c5c7a8a92737f273f2fa",
+      "file_size": 908,
+      "packet_size": 852,
+      "packet_fnv1a64": "0x2b56c110b480f210",
+      "status": "byte-identical"
+    }
+  ]
+}

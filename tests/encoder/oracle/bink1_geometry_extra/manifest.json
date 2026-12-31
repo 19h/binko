@@ -1,0 +1,1302 @@
+{
+ "reference": "RAD's Bink encoder",
+ "cases": [
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/base_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/base_rgb.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/fliph_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/flipv_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/FlipV"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/rotl_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/rotr_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/RotateRight"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/fliph_rgb.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/rotl_rgb.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/fliph_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/FlipH",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/fliph_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/FlipH",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/fliph_then_rotl.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/FlipH",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/rotl_then_fliph.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/RotateLeft",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/flipx2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipH",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/flip_hv.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipH",
+    "/FlipV"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/flip_vh.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipV",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/rotl2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/RotateLeft",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/rotl3.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/RotateLeft",
+    "/RotateLeft",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/rotl_rotr.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/RotateLeft",
+    "/RotateRight"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_big.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad12,9"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_odd.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad8,6"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_small.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad5,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_odd2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad10,7"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_w.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad10,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_small_odd.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad6,2"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_mix.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad9,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_same.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad7,5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_00.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad0,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_0_6.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad0,6"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_big_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad12,9"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_big_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad12,9",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_big_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad12,9",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_big_a_pinout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad12,9",
+    "/AlphaPremulIn",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_big_a_nw_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad12,9",
+    "/AlphaPremulOut",
+    "/NoAlphaWeight"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_in.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop2,1,4,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_oob.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop5,3,4,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_neg.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop-2,1,5,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_big.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop1,1,9,7"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_xonly.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop2"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_yonly.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop0,2"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_frac.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop1.9,0.7,4.9,2.9"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_negw.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop1,1,-2,2"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_negxy.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop-3,-2,9,7"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/crop_oob_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Crop5,3,4,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s56.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale5.6,4.4"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s55.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale5.5,4.5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s5.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s5_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale5,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s0_4.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale0,4"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm1m1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-1,-1"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-1"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-0.5,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm05m05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-0.5,-0.5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-2,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s_tiny.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-0.0001,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s1_0.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale1,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm1_3.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-1,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s3_m1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale3,-1"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm1_m05.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-1,-0.5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s0_m1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale0,-1"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm0001_4.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-0.0001,4"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s0_m0001.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale0,-0.0001"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s449.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale4.49,3.49"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s45.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale4.5,3.5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s5499.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale5.499,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/sm05_3.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale-0.5,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_s0m1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop1,1,6,2",
+    "/Scale0,-1"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_sm10.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad9,3",
+    "/Scale-1,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s12_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/p12_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/PointScale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/psamp12_8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/PointSample",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/p12_8_neg.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/PointScale-0.5,-0.5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/flip_scale.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipH",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/scale_flip.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale12,8",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/rot_scale.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/RotateLeft",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/scale_rot.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale12,8",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_scale.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad10,8",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/scale_pad.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale12,8",
+    "/Pad10,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_scale.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop1,1,6,2",
+    "/Scale0,3"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/scale_crop.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale0,3",
+    "/Crop1,1,4,2"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_m1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop1,1,6,2",
+    "/Scale-1,0"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/scale_m1m1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale3,2",
+    "/Scale-1,-1"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/pad_then_crop.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad12,9",
+    "/Crop2,1,7,5"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/crop_then_pad.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop2,1,4,3",
+    "/Pad12,9"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s_flip_again.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale12,8",
+    "/FlipH",
+    "/Scale5,4"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/s_flip_again2.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipH",
+    "/Scale12,8",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_a_s12x8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_a_s12x8_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_a_s12x8_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_a_p12x8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/PointScale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/psamp_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/PointSample",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_nw_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/NoAlphaWeight"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_then_pad_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Pad15,10"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_then_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad10,8",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_then_pad_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Pad15,10",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_then_pad_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Pad15,10",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_flip_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/flip_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/FlipH",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/rot_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/RotateLeft",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_rot_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/rot_scale_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/RotateLeft",
+    "/Scale12,8",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_rot_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/RotateLeft",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/crop_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Crop1,1,6,2",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_crop_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Crop1,1,6,2"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/crop_scale_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Crop1,1,6,2",
+    "/Scale12,8",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/scale_crop_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Crop1,1,6,2",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/two_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Scale5,4"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/two_scale_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Scale5,4",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/two_scale_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Scale5,4",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/two_scale_a_pinout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Scale5,4",
+    "/AlphaPremulIn",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/point_then_smooth_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/PointScale8,6",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad10,8",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/crop_m1m1_a_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Crop1,1,6,2",
+    "/Scale-1,-1",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/noop_a_s75.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale7,5"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/noop_a_s75_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale7,5",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/noop_a_s75_pin.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale7,5",
+    "/AlphaPremulIn"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/noop_a_s75_pinout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale7,5",
+    "/AlphaPremulIn",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/two_same_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Scale12,8",
+    "/Scale12,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_same_scale_a.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad10,8",
+    "/Scale10,8"
+   ]
+  },
+  {
+   "input": "in/pat7x5a.png",
+   "output": "out/pad_same_scale_a_pout.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha",
+    "/Pad10,8",
+    "/Scale10,8",
+    "/AlphaPremulOut"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_base.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_fliph.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FlipH"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_rotl.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/RotateLeft"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_pad.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad19,11"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_crop.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Crop3,2,10,5"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_pad_scale.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad19,11",
+    "/Scale21,13"
+   ]
+  },
+  {
+   "input": "in/gen16x8.y4m",
+   "output": "out/y16_scale_flip.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Scale21,13",
+    "/FlipV"
+   ]
+  },
+  {
+   "input": "in/gen17x13.y4m",
+   "output": "out/y17_base.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1"
+   ]
+  },
+  {
+   "input": "in/gen17x13.y4m",
+   "output": "out/y17_pad.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Pad20,15"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/syntax_lower.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/fliph"
+   ]
+  },
+  {
+   "input": "in/pat7x5rgb.png",
+   "output": "out/syntax_upper.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/FLIPH"
+   ]
+  }
+ ]
+}

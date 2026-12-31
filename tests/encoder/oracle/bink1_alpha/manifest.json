@@ -1,0 +1,271 @@
+{
+  "reference": "RAD's Bink encoder",
+  "cases": [
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/a33x25.lst",
+      "output": "out/a33x25_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a33x25.lst",
+      "output": "out/a33x25_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a33x25.lst",
+      "output": "out/a33x25_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a33x25.lst",
+      "output": "out/a33x25_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/a24x16.lst",
+      "output": "out/a24x16_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a24x16.lst",
+      "output": "out/a24x16_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a24x16.lst",
+      "output": "out/a24x16_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a24x16.lst",
+      "output": "out/a24x16_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/a40x24.lst",
+      "output": "out/a40x24_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a40x24.lst",
+      "output": "out/a40x24_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a40x24.lst",
+      "output": "out/a40x24_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a40x24.lst",
+      "output": "out/a40x24_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/a80x24.lst",
+      "output": "out/a80x24_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a80x24.lst",
+      "output": "out/a80x24_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a80x24.lst",
+      "output": "out/a80x24_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a128x24.lst",
+      "output": "out/a128x24_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a128x24.lst",
+      "output": "out/a128x24_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a128x24.lst",
+      "output": "out/a128x24_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a40x40.lst",
+      "output": "out/a40x40_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a40x40.lst",
+      "output": "out/a40x40_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a40x40.lst",
+      "output": "out/a40x40_old.bik",
+      "switches": [
+        "/Bink1",
+        "/Bink1Old",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_premulout_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_noweight_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_premulin_q002.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/DataRateByQuality0.02"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_premulout_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/a64.lst",
+      "output": "out/a64_noweight_def.bik",
+      "switches": [
+        "/Bink1",
+        "/Alpha",
+        "/NoAlphaWeight"
+      ]
+    }
+  ]
+}

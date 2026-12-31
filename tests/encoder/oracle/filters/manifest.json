@@ -1,0 +1,1299 @@
+{
+  "reference": "RAD's Bink encoder",
+  "cases": [
+    {
+      "input": "in/rows_8.png",
+      "output": "out/base_rows8.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/base_seq.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1"
+      ]
+    },
+    {
+      "input": "in/aseq_??.png*0-2",
+      "output": "out/base_aseq.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/base_rgba8.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace0"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace0"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o8.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace8"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o8.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace8"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace3"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace3"
+      ]
+    },
+    {
+      "input": "in/rows_8.png",
+      "output": "out/deint_rows8_o11.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace11"
+      ]
+    },
+    {
+      "input": "in/rows_9.png",
+      "output": "out/deint_rows9_o11.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace11"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/deint_rgba8_o0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace0"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/deint_rgba8_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/deint_rgba8_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/deint_rgba8_o8.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace8"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/deint_rgba8_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/deint_rgba8_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/temp_seq_s0.01.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.01"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/temp_seq_s0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/temp_seq_s0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/temp_seq_s0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/temp_seq_s0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/seq_??.png*0-2",
+      "output": "out/temp_seq_s1.0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise1.0"
+      ]
+    },
+    {
+      "input": "in/aseq_??.png*0-2",
+      "output": "out/temp_aseq_s0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/aseq_??.png*0-2",
+      "output": "out/temp_aseq_s0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/baseA_pin.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/baseA_pout.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/baseA_pinout.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/rgba8.png",
+      "output": "out/baseA_nw.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/NoAlphaWeight"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.0001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.0001"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.001"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.01.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.01"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_1.0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise1.0"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_def.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise"
+      ]
+    },
+    {
+      "input": "in/sms_??.png*0-2",
+      "output": "out/temps_none.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_def_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_def_0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_nw_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_nw_0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_pin_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_pin_0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_pout_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_pout_0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_pinout_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/sma_??.png*0-2",
+      "output": "out/tempsA_pinout_0.3.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut",
+        "/TemporalDenoise0.3"
+      ]
+    },
+    {
+      "input": "in/rn_2.png",
+      "output": "out/deint_rn2_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rn_2.png",
+      "output": "out/deint_rn2_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rn_2.png",
+      "output": "out/deint_rn2_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rn_2.png",
+      "output": "out/deint_rn2_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rn_3.png",
+      "output": "out/deint_rn3_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rn_3.png",
+      "output": "out/deint_rn3_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rn_3.png",
+      "output": "out/deint_rn3_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rn_3.png",
+      "output": "out/deint_rn3_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rn_5.png",
+      "output": "out/deint_rn5_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rn_5.png",
+      "output": "out/deint_rn5_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rn_5.png",
+      "output": "out/deint_rn5_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rn_5.png",
+      "output": "out/deint_rn5_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rn_8.png",
+      "output": "out/deint_rn8_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rn_8.png",
+      "output": "out/deint_rn8_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rn_8.png",
+      "output": "out/deint_rn8_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rn_8.png",
+      "output": "out/deint_rn8_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rn_9.png",
+      "output": "out/deint_rn9_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rn_9.png",
+      "output": "out/deint_rn9_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rn_9.png",
+      "output": "out/deint_rn9_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rn_9.png",
+      "output": "out/deint_rn9_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_nw_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_nw_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_pin_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_pin_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_pout_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_pout_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_pinout_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/rnA_7.png",
+      "output": "out/deint_rnA7_pinout_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.0001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.0001"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.0001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.0001"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.001"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.001"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.003.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.003"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.003.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.003"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.01.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.01"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.01.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.01"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.03.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.03"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_0.5.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.5"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_0.5.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.5"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_1.0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise1.0"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_1.0.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise1.0"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_nw_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_pin_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_pout_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/tga_??.png*0-2",
+      "output": "out/bigTa_pinout_0.1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut",
+        "/TemporalDenoise0.1"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigD_17_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigDA_17_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigD_17_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigDA_17_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigD_17_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigDA_17_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigD_17_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/bd_17.png",
+      "output": "out/bigDA_17_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigD_32_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigDA_32_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigD_32_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigDA_32_o2.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace2"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigD_32_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigDA_32_o9.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace9"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigD_32_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/bd_32.png",
+      "output": "out/bigDA_32_o10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/Deinterlace10"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_default.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise"
+      ]
+    },
+    {
+      "input": "in/tg_??.png*0-2",
+      "output": "out/bigT_zero.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0"
+      ]
+    },
+    {
+      "input": "in/seq4_??.png*0-3",
+      "output": "out/seq4_0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/seq2a_??.png*0-1",
+      "output": "out/seq2a_0.05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Alpha",
+        "/TemporalDenoise0.05"
+      ]
+    },
+    {
+      "input": "in/rn_8.png",
+      "output": "out/deint_rn8_o17.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace17"
+      ]
+    },
+    {
+      "input": "in/h1.png",
+      "output": "out/deint_h1_o1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1",
+        "/Deinterlace1"
+      ]
+    },
+    {
+      "input": "in/h1.png",
+      "output": "out/base_h1.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1"
+      ]
+    }
+  ]
+}

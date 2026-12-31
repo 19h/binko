@@ -1,0 +1,105 @@
+{
+ "reference": "RAD's Bink encoder",
+ "cases": [
+  {
+   "input": "in/hdr_black.exr",
+   "output": "out/x_hdr_black.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_white1.exr",
+   "output": "out/x_hdr_white1.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_white4.exr",
+   "output": "out/x_hdr_white4.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_red.exr",
+   "output": "out/x_hdr_red.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_green.exr",
+   "output": "out/x_hdr_green.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_blue.exr",
+   "output": "out/x_hdr_blue.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_quad.exr",
+   "output": "out/x_hdr_quad.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "input": "in/hdr_grayramp.exr",
+   "output": "out/x_hdr_grayramp.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1000"
+   ]
+  },
+  {
+   "name": "quad_nits1234",
+   "input": "in/hdr_quad.exr",
+   "output": "out/quad_nits1234.bk2",
+   "switches": [
+    "/Bink2",
+    "/Bink2HDR",
+    "/NoVAQ",
+    "/KeyFrameEvery10",
+    "/Nits1234"
+   ]
+  }
+ ]
+}

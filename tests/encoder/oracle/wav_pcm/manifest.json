@@ -1,0 +1,161 @@
+{
+ "reference": "RAD's Bink encoder",
+ "cases": [
+  {
+   "input": "in/w2_n24.wav",
+   "output": "out/w2_n24.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "input": "in/w2_n24_floor.wav",
+   "output": "out/w2_n24_floor.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n24_floor.bk2"
+  },
+  {
+   "input": "in/w2_n24_round.wav",
+   "output": "out/w2_n24_round.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n24_round.bk2"
+  },
+  {
+   "input": "in/w2_n24_trunc0.wav",
+   "output": "out/w2_n24_trunc0.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n24_trunc0.bk2"
+  },
+  {
+   "input": "in/w2_n32.wav",
+   "output": "out/w2_n32.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n32.bk2"
+  },
+  {
+   "input": "in/w2_n32_floor.wav",
+   "output": "out/w2_n32_floor.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n32_floor.bk2"
+  },
+  {
+   "input": "in/w2_n32_round.wav",
+   "output": "out/w2_n32_round.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n32_round.bk2"
+  },
+  {
+   "input": "in/w2_n8.wav",
+   "output": "out/w2_n8.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "input": "in/w2_n8_bias.wav",
+   "output": "out/w2_n8_bias.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n8_bias.bk2"
+  },
+  {
+   "input": "in/w2_n8_round.wav",
+   "output": "out/w2_n8_round.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n8_round.bk2"
+  },
+  {
+   "input": "in/w2_n8_shift.wav",
+   "output": "out/w2_n8_shift.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_n8_shift.bk2"
+  },
+  {
+   "input": "in/w2_nf32.wav",
+   "output": "out/w2_nf32.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_nf32.bk2"
+  },
+  {
+   "input": "in/w2_nf32_r32767.wav",
+   "output": "out/w2_nf32_r32767.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_nf32_r32767.bk2"
+  },
+  {
+   "input": "in/w2_nf32_r32768.wav",
+   "output": "out/w2_nf32_r32768.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_nf32_r32768.bk2"
+  },
+  {
+   "input": "in/w2_nf32_trunc.wav",
+   "output": "out/w2_nf32_trunc.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w2_nf32_trunc.bk2"
+  },
+  {
+   "input": "in/w1_f32.wav",
+   "output": "out/w1_f32.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w1_f32.bk2"
+  },
+  {
+   "input": "in/w1_s16.wav",
+   "output": "out/w1_s16.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w1_s16.bk2"
+  },
+  {
+   "input": "in/w1_s24.wav",
+   "output": "out/w1_s24.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "input": "in/w1_s32.wav",
+   "output": "out/w1_s32.zero.bk2",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/w1_s32.bk2"
+  },
+  {
+   "input": "in/w1_u8.wav",
+   "output": "out/w1_u8.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  }
+ ]
+}

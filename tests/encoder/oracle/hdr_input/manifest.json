@@ -1,0 +1,300 @@
+{
+  "reference": "RAD's Bink encoder",
+  "cases": [
+    {
+      "input": "in/chroma_rec2020.lst",
+      "output": "out/chroma_rec2020_def.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/chroma_rec2020.lst",
+      "output": "out/chroma_rec2020_f709.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn",
+        "/ForceRec709Input"
+      ]
+    },
+    {
+      "input": "in/chroma_rec709.lst",
+      "output": "out/chroma_rec709_def.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/chroma_rec709.lst",
+      "output": "out/chroma_rec709_f709.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn",
+        "/ForceRec709Input"
+      ]
+    },
+    {
+      "input": "in/chroma_p3.lst",
+      "output": "out/chroma_p3_def.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/chroma_p3.lst",
+      "output": "out/chroma_p3_f709.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn",
+        "/ForceRec709Input"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a0.lst",
+      "output": "out/flatpng_a0_default.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a0.lst",
+      "output": "out/flatpng_a0_premulin.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn",
+        "/AlphaPremulIn"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a0.lst",
+      "output": "out/flatpng_a0_premulout.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a64.lst",
+      "output": "out/flatpng_a64_default.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a64.lst",
+      "output": "out/flatpng_a64_premulin.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn",
+        "/AlphaPremulIn"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a64.lst",
+      "output": "out/flatpng_a64_premulout.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a255.lst",
+      "output": "out/flatpng_a255_default.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a255.lst",
+      "output": "out/flatpng_a255_premulin.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn",
+        "/AlphaPremulIn"
+      ]
+    },
+    {
+      "input": "in/flat_alpha/a255.lst",
+      "output": "out/flatpng_a255_premulout.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/alpha_exr.lst",
+      "output": "out/alpha_exr_premulout.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/alpha_exr.lst",
+      "output": "out/alpha_exr_noweight.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/alpha_exr.lst",
+      "output": "out/alpha_exr_noalpha.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/alpha_exr.lst",
+      "output": "out/alpha_exr_premulinout.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits1000",
+        "/Alpha",
+        "/AlphaPremulIn",
+        "/AlphaPremulOut",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/alpha_exr.lst",
+      "output": "out/alpha_exr_png_nits100.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Nits100",
+        "/Alpha",
+        "/AlphaPremulOut"
+      ]
+    },
+    {
+      "input": "in/alpha_png.lst",
+      "output": "out/alpha_png_default.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/alpha_png.lst",
+      "output": "out/alpha_png_premulout.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/AlphaPremulOut",
+        "/NoAlphaWarn"
+      ]
+    },
+    {
+      "input": "in/alpha_png.lst",
+      "output": "out/alpha_png_noweight.bk2",
+      "switches": [
+        "/Bink2",
+        "/Bink2HDR",
+        "/NoVAQ",
+        "/KeyFrameEvery10",
+        "/Alpha",
+        "/NoAlphaWeight",
+        "/NoAlphaWarn"
+      ]
+    }
+  ]
+}

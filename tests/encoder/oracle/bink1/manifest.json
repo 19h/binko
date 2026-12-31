@@ -1,0 +1,299 @@
+{
+  "reference": "RAD's Bink encoder",
+  "cases": [
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_kf1.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_d100.bik",
+      "switches": [
+        "/Bink1",
+        "/D100"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_d4000.bik",
+      "switches": [
+        "/Bink1",
+        "/D4000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_d7000.bik",
+      "switches": [
+        "/Bink1",
+        "/D7000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_d50000.bik",
+      "switches": [
+        "/Bink1",
+        "/D50000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_q0001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality0.001"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_q01.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality0.1"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_q05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality0.5"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_q10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1.0"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_kr1000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyRate1000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_kr5000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyRate5000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_d5000_kr1000.bik",
+      "switches": [
+        "/Bink1",
+        "/D5000",
+        "/KeyRate1000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_kf1_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_kf1_q05.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1",
+        "/DataRateByQuality0.5"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_kf1_kr1000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1",
+        "/KeyRate1000"
+      ]
+    },
+    {
+      "input": "in/suite71full.y4m",
+      "output": "out/s_nov.bik",
+      "switches": [
+        "/Bink1",
+        "/NoVAQ"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_def.bik",
+      "switches": [
+        "/Bink1"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_kf1.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_d100.bik",
+      "switches": [
+        "/Bink1",
+        "/D100"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_d4000.bik",
+      "switches": [
+        "/Bink1",
+        "/D4000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_d7000.bik",
+      "switches": [
+        "/Bink1",
+        "/D7000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_d50000.bik",
+      "switches": [
+        "/Bink1",
+        "/D50000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_q0001.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality0.001"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_q01.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality0.1"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_q05.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality0.5"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_q10.bik",
+      "switches": [
+        "/Bink1",
+        "/DataRateByQuality1.0"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_kr1000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyRate1000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_kr5000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyRate5000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_d5000_kr1000.bik",
+      "switches": [
+        "/Bink1",
+        "/D5000",
+        "/KeyRate1000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_kf1_d5000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1",
+        "/D5000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_kf1_q05.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1",
+        "/DataRateByQuality0.5"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_kf1_kr1000.bik",
+      "switches": [
+        "/Bink1",
+        "/KeyFrameEvery1",
+        "/KeyRate1000"
+      ]
+    },
+    {
+      "input": "in/mf64.y4m",
+      "output": "out/m_nov.bik",
+      "switches": [
+        "/Bink1",
+        "/NoVAQ"
+      ]
+    }
+  ]
+}

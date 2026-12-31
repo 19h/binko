@@ -1,0 +1,297 @@
+{
+ "reference": "RAD's Bink encoder",
+ "cases": [
+  {
+   "name": "rdft_44100st_auto",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_44100st_auto.bik"
+  },
+  {
+   "name": "rdft_48000st_auto",
+   "input": "in/composite_48000_2_1.0_15_1.avi",
+   "output": "out/rdft_48000st_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_48000st_auto.bik"
+  },
+  {
+   "name": "rdft_noise_auto",
+   "input": "in/noise_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_noise_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_noise_auto.bik"
+  },
+  {
+   "name": "rdft_ramp_auto",
+   "input": "in/ramp_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_ramp_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_ramp_auto.bik"
+  },
+  {
+   "name": "rdft_44100st_d5000",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_d5000.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/D5000"
+   ],
+   "stock_output": "out/rdft_44100st_d5000.bik"
+  },
+  {
+   "name": "rdft_44100st_keyrate500",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_keyrate500.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/KeyRate500"
+   ]
+  },
+  {
+   "name": "rdft_44100st_quality02",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_quality02.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/DataRateByQuality0.2"
+   ]
+  },
+  {
+   "name": "rdft_44100st_osr22050",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_osr22050.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/OutputSndRate22050"
+   ]
+  },
+  {
+   "name": "rdft_44100st_nosound",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_nosound.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/NoSound"
+   ]
+  },
+  {
+   "name": "rdft_44100mo_auto",
+   "input": "in/composite_44100_1_1.0_15_1.avi",
+   "output": "out/rdft_44100mo_auto.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ]
+  },
+  {
+   "name": "rdft_22050mo_auto",
+   "input": "in/composite_22050_1_1.0_15_1.avi",
+   "output": "out/rdft_22050mo_auto.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ]
+  },
+  {
+   "name": "rdft_11025st_auto",
+   "input": "in/composite_11025_2_1.0_15_1.avi",
+   "output": "out/rdft_11025st_auto.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ]
+  },
+  {
+   "name": "rdft_frac30_auto",
+   "input": "in/frac_f2997_30f_44100st_44100_2.avi",
+   "output": "out/rdft_frac30_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_frac30_auto.bik"
+  },
+  {
+   "name": "rdft_frac50_auto",
+   "input": "in/frac_f50_50f_44100st_44100_2.avi",
+   "output": "out/rdft_frac50_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_frac50_auto.bik"
+  },
+  {
+   "name": "rdft_44100st_peaknorm6",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_peaknorm6.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/NormalizePeak6"
+   ],
+   "stock_output": "out/rdft_44100st_peaknorm6.bik"
+  },
+  {
+   "name": "rdft_44100st_offset50",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_offset50.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/AudioStartOffset50.0"
+   ],
+   "stock_output": "out/rdft_44100st_offset50.bik"
+  },
+  {
+   "name": "rdft_44100st_keyframes",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_keyframes.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/KeyFrames(1;3;5)"
+   ],
+   "stock_output": "out/rdft_44100st_keyframes.bik"
+  },
+  {
+   "name": "rdft_44100st_dataratepct10",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_dataratepct10.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/DataRateByPercent10"
+   ],
+   "stock_output": "out/rdft_44100st_dataratepct10.bik"
+  },
+  {
+   "name": "rdft_44100st_peakrate10000",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_peakrate10000.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/PeakDataRate10000"
+   ],
+   "stock_output": "out/rdft_44100st_peakrate10000.bik"
+  },
+  {
+   "name": "rdft_44100st_slices2",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/rdft_44100st_slices2.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/Slices2"
+   ],
+   "stock_output": "out/rdft_44100st_slices2.bik"
+  },
+  {
+   "name": "dct11_44100st_auto",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/dct11_44100st_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio11Deprecated"
+   ],
+   "stock_output": "out/dct11_44100st_auto.bik"
+  },
+  {
+   "name": "dct11_44100st_keyrate500",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/dct11_44100st_keyrate500.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio11Deprecated",
+    "/KeyRate500"
+   ]
+  },
+  {
+   "name": "dct11_44100st_d5000",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/dct11_44100st_d5000.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio11Deprecated",
+    "/D5000"
+   ]
+  },
+  {
+   "name": "dct_44100st_auto",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/dct_44100st_auto.zero.bik",
+   "switches": [
+    "/Bink2"
+   ],
+   "stock_output": "out/dct_44100st_auto.bik"
+  },
+  {
+   "name": "rdft_44100st_25f_auto",
+   "input": "in/composite_44100_2_1.0_25_1.avi",
+   "output": "out/rdft_44100st_25f_auto.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated"
+   ],
+   "stock_output": "out/rdft_44100st_25f_auto.bik"
+  },
+  {
+   "name": "rdft_44100st_25f_offset50",
+   "input": "in/composite_44100_2_1.0_25_1.avi",
+   "output": "out/rdft_44100st_25f_offset50.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/AudioStartOffset50.0"
+   ],
+   "stock_output": "out/rdft_44100st_25f_offset50.bik"
+  },
+  {
+   "name": "rdft_48000st_25f_osr44100",
+   "input": "in/c48000_2_fps25.avi",
+   "output": "out/rdft_48000st_25f_osr44100.zero.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio1Deprecated",
+    "/OutputSndRate44100"
+   ],
+   "stock_output": "out/rdft_48000st_25f_osr44100.bik"
+  },
+  {
+   "name": "dct11_44100st_25f_auto",
+   "input": "in/composite_44100_2_1.0_25_1.avi",
+   "output": "out/dct11_44100st_25f_auto.bik",
+   "switches": [
+    "/Bink2",
+    "/BinkAudio11Deprecated"
+   ]
+  },
+  {
+   "name": "dct_44100st_25f_auto",
+   "input": "in/composite_44100_2_1.0_25_1.avi",
+   "output": "out/dct_44100st_25f_auto.bik",
+   "switches": [
+    "/Bink2"
+   ]
+  }
+ ]
+}

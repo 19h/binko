@@ -1,0 +1,867 @@
+{
+ "reference": "RAD's Bink encoder",
+ "cases": [
+  {
+   "name": "f2997_30f_44100st",
+   "input": "in/frac_f2997_30f_44100st_44100_2.avi",
+   "output": "out/f2997_30f_44100st.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "f2997_30f_48000mo_b2",
+   "input": "in/frac_f2997_30f_48000mo_b2_48000_1.avi",
+   "output": "out/f2997_30f_48000mo_b2.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "name": "f2997_30f_22050st_rdft",
+   "input": "in/frac_f2997_30f_22050st_rdft_22050_2.avi",
+   "output": "out/f2997_30f_22050st_rdft.bik",
+   "switches": [
+    "/Bink1",
+    "/BinkAudio1Deprecated"
+   ]
+  },
+  {
+   "name": "f23976_30f_48000st",
+   "input": "in/frac_f23976_30f_48000st_48000_2.avi",
+   "output": "out/f23976_30f_48000st.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "f23976_30f_44100mo_b2",
+   "input": "in/frac_f23976_30f_44100mo_b2_44100_1.avi",
+   "output": "out/f23976_30f_44100mo_b2.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "name": "f25_7f_32000st",
+   "input": "in/frac_f25_7f_32000st_32000_2.avi",
+   "output": "out/f25_7f_32000st.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "f24_7f_44100mo",
+   "input": "in/frac_f24_7f_44100mo_44100_1.avi",
+   "output": "out/f24_7f_44100mo.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "name": "f12_5f_11025st_rdft",
+   "input": "in/frac_f12_5f_11025st_rdft_11025_2.avi",
+   "output": "out/f12_5f_11025st_rdft.bik",
+   "switches": [
+    "/Bink1",
+    "/BinkAudio1Deprecated"
+   ]
+  },
+  {
+   "name": "f50_50f_44100st",
+   "input": "in/frac_f50_50f_44100st_44100_2.avi",
+   "output": "out/f50_50f_44100st.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "f1001_1001_mo",
+   "input": "in/frac_f1001_1001_mo_8000_1.avi",
+   "output": "out/f1001_1001_mo.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "osr_44100_2ch_to8000_b1",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/osr_44100_2ch_to8000_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate8000"
+   ]
+  },
+  {
+   "name": "osr_44100_2ch_to11025_b1",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/osr_44100_2ch_to11025_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate11025"
+   ]
+  },
+  {
+   "name": "osr_44100_2ch_to22050_b1",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/osr_44100_2ch_to22050_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate22050"
+   ]
+  },
+  {
+   "name": "osr_44100_2ch_to32000_b1",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/osr_44100_2ch_to32000_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate32000"
+   ]
+  },
+  {
+   "name": "osr_44100_2ch_to48000_b1",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/osr_44100_2ch_to48000_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate48000"
+   ]
+  },
+  {
+   "name": "osr_44100_1ch_to22050_b1",
+   "input": "in/composite_44100_1_1.0_15_1.avi",
+   "output": "out/osr_44100_1ch_to22050_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate22050"
+   ]
+  },
+  {
+   "name": "osr_44100_1ch_to48000_b1",
+   "input": "in/composite_44100_1_1.0_15_1.avi",
+   "output": "out/osr_44100_1ch_to48000_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate48000"
+   ]
+  },
+  {
+   "name": "osr_22050_1ch_to44100_b1",
+   "input": "in/composite_22050_1_1.0_15_1.avi",
+   "output": "out/osr_22050_1ch_to44100_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate44100"
+   ]
+  },
+  {
+   "name": "osr_48000_2ch_to44100_b1",
+   "input": "in/composite_48000_2_1.0_15_1.avi",
+   "output": "out/osr_48000_2ch_to44100_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate44100"
+   ]
+  },
+  {
+   "name": "osr_8000_1ch_to32000_b1",
+   "input": "in/composite_8000_1_1.0_15_1.avi",
+   "output": "out/osr_8000_1ch_to32000_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate32000"
+   ]
+  },
+  {
+   "name": "osr_11025_2ch_to22050_b1",
+   "input": "in/composite_11025_2_1.0_15_1.avi",
+   "output": "out/osr_11025_2ch_to22050_b1.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate22050"
+   ]
+  },
+  {
+   "name": "osr_44100_2ch_to22050_b2",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/osr_44100_2ch_to22050_b2.bk2",
+   "switches": [
+    "/Bink2",
+    "/OutputSndRate22050"
+   ]
+  },
+  {
+   "name": "peak_3.3",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/peak_3.3.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak3.3"
+   ]
+  },
+  {
+   "name": "peak_def",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/peak_def.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak"
+   ]
+  },
+  {
+   "name": "peak_0",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/peak_0.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak0"
+   ]
+  },
+  {
+   "name": "peak_6",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/peak_6.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak6"
+   ]
+  },
+  {
+   "name": "peak_12",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/peak_12.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak12"
+   ]
+  },
+  {
+   "name": "peak_m6",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/peak_m6.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak-6"
+   ]
+  },
+  {
+   "name": "peak_ramp_3.3",
+   "input": "in/ramp_44100_2_1.0_15_1.avi",
+   "output": "out/peak_ramp_3.3.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak3.3"
+   ]
+  },
+  {
+   "name": "peak_noise_1",
+   "input": "in/noise_44100_2_1.0_15_1.avi",
+   "output": "out/peak_noise_1.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak"
+   ]
+  },
+  {
+   "name": "peak_22050mo_3.3",
+   "input": "in/composite_22050_1_1.0_15_1.avi",
+   "output": "out/peak_22050mo_3.3.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak3.3"
+   ]
+  },
+  {
+   "name": "loud_16",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_16.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "loud_23",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_23.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness23"
+   ]
+  },
+  {
+   "name": "loud_10",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_10.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness10"
+   ]
+  },
+  {
+   "name": "loud_0",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_0.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness0"
+   ]
+  },
+  {
+   "name": "loud_m16",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_m16.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness-16"
+   ]
+  },
+  {
+   "name": "loud_18.5",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_18.5.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness18.5"
+   ]
+  },
+  {
+   "name": "loud_def",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/loud_def.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness"
+   ]
+  },
+  {
+   "name": "loud_ramp_16",
+   "input": "in/ramp_44100_2_1.0_15_1.avi",
+   "output": "out/loud_ramp_16.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "loud_noise_16",
+   "input": "in/noise_44100_2_1.0_15_1.avi",
+   "output": "out/loud_noise_16.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "loud_22050mo_16",
+   "input": "in/composite_22050_1_1.0_15_1.avi",
+   "output": "out/loud_22050mo_16.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "loud_11025st_16",
+   "input": "in/composite_11025_2_1.0_15_1.avi",
+   "output": "out/loud_11025st_16.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "off_p50",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_p50.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset50.0"
+   ]
+  },
+  {
+   "name": "off_m50",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_m50.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-50.0"
+   ]
+  },
+  {
+   "name": "off_p0.7",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_p0.7.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset0.7"
+   ]
+  },
+  {
+   "name": "off_m0.7",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_m0.7.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-0.7"
+   ]
+  },
+  {
+   "name": "off_p2.5",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_p2.5.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset2.5"
+   ]
+  },
+  {
+   "name": "off_m2.5",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_m2.5.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-2.5"
+   ]
+  },
+  {
+   "name": "off_p11.6",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_p11.6.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset11.6"
+   ]
+  },
+  {
+   "name": "off_m11.6",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_m11.6.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-11.6"
+   ]
+  },
+  {
+   "name": "off_p20000",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_p20000.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset20000.0"
+   ]
+  },
+  {
+   "name": "off_m20000",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_m20000.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-20000.0"
+   ]
+  },
+  {
+   "name": "off_p0.023",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_p0.023.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset0.023"
+   ]
+  },
+  {
+   "name": "off_m0.023",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/off_m0.023.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-0.023"
+   ]
+  },
+  {
+   "name": "off_22050mo_p1.5",
+   "input": "in/composite_22050_1_1.0_15_1.avi",
+   "output": "out/off_22050mo_p1.5.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset1.5"
+   ]
+  },
+  {
+   "name": "off_22050mo_m1.5",
+   "input": "in/composite_22050_1_1.0_15_1.avi",
+   "output": "out/off_22050mo_m1.5.bik",
+   "switches": [
+    "/Bink1",
+    "/AudioStartOffset-1.5"
+   ]
+  },
+  {
+   "name": "off_48000st_p7.3_b2",
+   "input": "in/composite_48000_2_1.0_15_1.avi",
+   "output": "out/off_48000st_p7.3_b2.zero.bk2",
+   "switches": [
+    "/Bink2",
+    "/AudioStartOffset7.3"
+   ],
+   "stock_output": "out/off_48000st_p7.3_b2.bk2"
+  },
+  {
+   "name": "off_48000st_m7.3_b2",
+   "input": "in/composite_48000_2_1.0_15_1.avi",
+   "output": "out/off_48000st_m7.3_b2.zero.bk2",
+   "switches": [
+    "/Bink2",
+    "/AudioStartOffset-7.3"
+   ],
+   "stock_output": "out/off_48000st_m7.3_b2.bk2"
+  },
+  {
+   "name": "combo_osr22050_off100",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/combo_osr22050_off100.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate22050",
+    "/AudioStartOffset100"
+   ]
+  },
+  {
+   "name": "combo_osr22050_loud16",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/combo_osr22050_loud16.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate22050",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "combo_loud_then_peak",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/combo_loud_then_peak.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizeLoudness16",
+    "/NormalizePeak6"
+   ]
+  },
+  {
+   "name": "combo_peak_then_loud",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/combo_peak_then_loud.bik",
+   "switches": [
+    "/Bink1",
+    "/NormalizePeak6",
+    "/NormalizeLoudness16"
+   ]
+  },
+  {
+   "name": "combo_osr_loud_off",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/combo_osr_loud_off.bik",
+   "switches": [
+    "/Bink1",
+    "/OutputSndRate22050",
+    "/NormalizeLoudness16",
+    "/AudioStartOffset-100"
+   ]
+  },
+  {
+   "name": "combo_level6_osr",
+   "input": "in/composite_44100_2_1.0_15_1.avi",
+   "output": "out/combo_level6_osr.bik",
+   "switches": [
+    "/Bink1",
+    "/SoundCompress6",
+    "/OutputSndRate32000"
+   ]
+  },
+  {
+   "name": "mix_loop_44100st_037",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_2_037.wav",
+   "output": "out/mix_loop_44100st_037.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_44100st_055_b2",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_2_055.wav",
+   "output": "out/mix_loop_44100st_055_b2.bk2",
+   "switches": [
+    "/Bink2",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_44100mo_037",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_1_037.wav",
+   "output": "out/mix_loop_44100mo_037.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_22050st_043_b2",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_22050_2_043.wav",
+   "output": "out/mix_loop_22050st_043_b2.bk2",
+   "switches": [
+    "/Bink2",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_48000mo_061",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_48000_1_061.wav",
+   "output": "out/mix_loop_48000mo_061.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_11025st_037",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_11025_2_037.wav",
+   "output": "out/mix_loop_11025st_037.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_8000mo_041",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_8000_1_041.wav",
+   "output": "out/mix_loop_8000mo_041.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_silence_44100st_05_b2",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_silence_44100_2_05.wav",
+   "output": "out/mix_loop_silence_44100st_05_b2.bk2",
+   "switches": [
+    "/Bink2",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_ramp_32000st_033",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_ramp_32000_2_033.wav",
+   "output": "out/mix_loop_ramp_32000st_033.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_noloop_44100st_037",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_2_037.wav",
+   "output": "out/mix_noloop_44100st_037.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "mix_noloop_44100st_055_b2",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_2_055.wav",
+   "output": "out/mix_noloop_44100st_055_b2.bk2",
+   "switches": [
+    "/Bink2"
+   ]
+  },
+  {
+   "name": "mix_loop_long3s_44100st",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_2_3s.wav",
+   "output": "out/mix_loop_long3s_44100st.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_noloop_long3s_44100st",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_comp_44100_2_3s.wav",
+   "output": "out/mix_noloop_long3s_44100st.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "mix_loop_short1_44100mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_short1_44100_1.wav",
+   "output": "out/mix_loop_short1_44100mo.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_noloop_short1_44100mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_short1_44100_1.wav",
+   "output": "out/mix_noloop_short1_44100mo.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "mix_loop_short3_11025st",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_short3_11025_2.wav",
+   "output": "out/mix_loop_short3_11025st.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_loop_odd8001_8000mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_odd8001_8000_1.wav",
+   "output": "out/mix_loop_odd8001_8000mo.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_noloop_odd8001_8000mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_odd8001_8000_1.wav",
+   "output": "out/mix_noloop_odd8001_8000mo.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "mix_loop_odd44101_44100mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_odd44101_44100_1.wav",
+   "output": "out/mix_loop_odd44101_44100mo.bik",
+   "switches": [
+    "/Bink1",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_noloop_odd44101_44100mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_odd44101_44100_1.wav",
+   "output": "out/mix_noloop_odd44101_44100mo.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "name": "mix_raw4_44100st",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw4_44100_2.raw",
+   "output": "out/mix_raw4_44100st.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType4",
+    "/InputForceRate44100"
+   ]
+  },
+  {
+   "name": "mix_raw4_44100st_loop",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw4_44100_2.raw",
+   "output": "out/mix_raw4_44100st_loop.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType4",
+    "/InputForceRate44100",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_raw3_22050mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw3_22050_1.raw",
+   "output": "out/mix_raw3_22050mo.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType3",
+    "/InputForceRate22050"
+   ]
+  },
+  {
+   "name": "mix_raw3_22050mo_loop_b2",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw3_22050_1.raw",
+   "output": "out/mix_raw3_22050mo_loop_b2.bk2",
+   "switches": [
+    "/Bink2",
+    "/InputForceType3",
+    "/InputForceRate22050",
+    "/Loop"
+   ]
+  },
+  {
+   "name": "mix_raw1_44100mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw1_44100_1.raw",
+   "output": "out/mix_raw1_44100mo.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType1",
+    "/InputForceRate44100"
+   ]
+  },
+  {
+   "name": "mix_raw2_22050st",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw2_22050_2.raw",
+   "output": "out/mix_raw2_22050st.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType2",
+    "/InputForceRate22050"
+   ]
+  },
+  {
+   "name": "mix_raw4_skip13_44100st",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw4_skip13_44100_2.raw",
+   "output": "out/mix_raw4_skip13_44100st.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType4",
+    "/InputForceRate44100",
+    "/InputSkip13"
+   ]
+  },
+  {
+   "name": "mix_raw3_odd_22050mo",
+   "input": "in/vid2s_only.avi",
+   "audio": "in/mix_raw3_odd_22050_1.raw",
+   "output": "out/mix_raw3_odd_22050mo.bik",
+   "switches": [
+    "/Bink1",
+    "/InputForceType3",
+    "/InputForceRate22050"
+   ]
+  }
+ ]
+}

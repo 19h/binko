@@ -1,0 +1,455 @@
+{
+ "reference": "RAD's Bink encoder",
+ "cases": [
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_auto.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateAutomatic"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_q0002.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.002"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_q005.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.05"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_q02.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.2"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_q07.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.7"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_q1.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_d100.bik",
+   "switches": [
+    "/Bink1",
+    "/D100"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_d5000.bik",
+   "switches": [
+    "/Bink1",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_pct10.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByPercent10"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_pk2000.bik",
+   "switches": [
+    "/Bink1",
+    "/PeakDataRate2000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_pm15.bik",
+   "switches": [
+    "/Bink1",
+    "/PeakDataRateMult1.5"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_kr500.bik",
+   "switches": [
+    "/Bink1",
+    "/KeyRate500"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_olddef.bik",
+   "switches": [
+    "/Bink1",
+    "/Bink1Old"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_oldq02.bik",
+   "switches": [
+    "/Bink1",
+    "/Bink1Old",
+    "/DataRateByQuality0.2"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_oldd5k.bik",
+   "switches": [
+    "/Bink1",
+    "/Bink1Old",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_oldd50k.bik",
+   "switches": [
+    "/Bink1",
+    "/Bink1Old",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_novaq.bik",
+   "switches": [
+    "/Bink1",
+    "/NoVAQ"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_lightvaq.bik",
+   "switches": [
+    "/Bink1",
+    "/LightVAQ"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64_heavyvaq.bik",
+   "switches": [
+    "/Bink1",
+    "/HeavyVAQ"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64a_def.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64a_q01.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/DataRateByQuality0.1"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64a_d5000.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64a_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64ao_q02.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/AlphaPremulOut",
+    "/DataRateByQuality0.2"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64ao_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/AlphaPremulOut",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/rand_a_64x64.png",
+   "output": "out/ra64ao_oldd50k.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/AlphaPremulOut",
+    "/Bink1Old",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/check_a_64x64.png",
+   "output": "out/ca64_def.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha"
+   ]
+  },
+  {
+   "input": "in/check_a_64x64.png",
+   "output": "out/ca64_q0002.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/DataRateByQuality0.002"
+   ]
+  },
+  {
+   "input": "in/check_a_64x64.png",
+   "output": "out/ca64_q07.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/DataRateByQuality0.7"
+   ]
+  },
+  {
+   "input": "in/check_a_64x64.png",
+   "output": "out/ca64_oldq02.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/Bink1Old",
+    "/DataRateByQuality0.2"
+   ]
+  },
+  {
+   "input": "in/grad_64x64.png",
+   "output": "out/g64_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/gray_96x48.png",
+   "output": "out/gr96_q01.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.1"
+   ]
+  },
+  {
+   "input": "in/rand_a_33x17.png",
+   "output": "out/ra33_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/rand_a_127x65.png",
+   "output": "out/ra127_q01.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.1"
+   ]
+  },
+  {
+   "input": "in/rand_a_300x16.png",
+   "output": "out/ra300_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/check_a_640x16.png",
+   "output": "out/ca640_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/check_a_640x16.png",
+   "output": "out/ca640_q01.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.1"
+   ]
+  },
+  {
+   "input": "in/rand_640x64.png",
+   "output": "out/rand_640x64_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/rand_640x64.png",
+   "output": "out/rand_640x64_alpha_q05.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/DataRateByQuality0.5"
+   ]
+  },
+  {
+   "input": "in/pat_1024x64.png",
+   "output": "out/pat_1024x64_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/rand_320x128.png",
+   "output": "out/rand_320x128_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/pat_2048x16.png",
+   "output": "out/pat_2048x16_old_d50k.bik",
+   "switches": [
+    "/Bink1",
+    "/Bink1Old",
+    "/D50000"
+   ]
+  },
+  {
+   "input": "in/rand_2048x8.png",
+   "output": "out/rand_2048x8_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_def.bik",
+   "switches": [
+    "/Bink1"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_q02.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality0.2"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_d1k.bik",
+   "switches": [
+    "/Bink1",
+    "/D1000"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_kf2.bik",
+   "switches": [
+    "/Bink1",
+    "/KeyFrameEvery2",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_old.bik",
+   "switches": [
+    "/Bink1",
+    "/Bink1Old",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_alpha.bik",
+   "switches": [
+    "/Bink1",
+    "/Alpha",
+    "/D5000"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_kr.bik",
+   "switches": [
+    "/Bink1",
+    "/D5000",
+    "/KeyRate1000"
+   ]
+  },
+  {
+   "input": "in/seqmove.lst",
+   "output": "out/seq_peak.bik",
+   "switches": [
+    "/Bink1",
+    "/D5000",
+    "/PeakDataRate2000"
+   ]
+  },
+  {
+   "input": "in/a12x8.png",
+   "output": "out/dct_overflow_a12x8.bik",
+   "switches": [
+    "/Bink1",
+    "/DataRateByQuality1",
+    "/Alpha"
+   ]
+  }
+ ]
+}
