@@ -133,6 +133,7 @@ Begin with the first group. The others are for looking things up.
   - [GPU buffers](docs/specifications/gpu-buffers.md)
 - **Development**
   - [Contributing](CONTRIBUTING.md)
+  - [Rules for every change](AGENTS.md): review of the documentation, format and size of files
   - [Tests](docs/development/testing.md): how to run them and what each one needs
   - [Verification](docs/development/verification.md): what is compared, and what is not
   - [Writing documentation](docs/development/documentation.md)

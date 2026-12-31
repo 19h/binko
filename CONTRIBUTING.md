@@ -26,11 +26,14 @@ Do not attach files that you may not share. Most problems can be shown with a ge
    [architecture pages](docs/architecture/README.md) explain how the parts work together.
 3. Change one thing at a time.
 4. Add a unit test that fails without your change.
-5. Format the code with `clang-format -i` on the files you changed. The style is in `.clang-format`.
+5. Format the files you changed with `clang-format -i`, except for the [tables](AGENTS.md#tables). Then
+   follow the [rules that clang-format does not know](AGENTS.md#what-you-do-by-hand).
 6. Build without warnings. Run all tests again, with and without SIMD.
-7. Update the [documentation](docs/development/documentation.md).
+7. [Review all documentation](AGENTS.md#review-all-documentation), whatever you changed, and correct it.
 
 ## Rules for the code
+
+[Rules for every change](AGENTS.md) has those for the format, the size of files and shared code. In addition:
 
 - C++23 without extensions. The headers `c_api.h` and `c_encoder.h` must stay valid C17.
 - Functions that can fail return `Expected<T>`.

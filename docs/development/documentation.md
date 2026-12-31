@@ -50,7 +50,10 @@ twice, keep the one in the reference.
 - C++ examples must compile. They can leave out `main` and the includes if the page has shown them.
 - Check the results of `Expected` in examples. Readers copy them.
 
-## When the code changes
+## When something changes
+
+Every change to the repository requires a [review of all pages](../../AGENTS.md#review-all-documentation).
+The table shows where to begin. It does not replace the review.
 
 | Change | Pages |
 |---|---|
